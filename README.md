@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository has moved to [github.com/RaZoD1/aoc](https://github.com/RaZoD1/aoc)** (now in [`rust/2015`](https://github.com/RaZoD1/aoc/tree/main/rust/2015)) and is archived.
+> All Advent of Code years and languages now live there, with full commit history.
+
 <img src="./.assets/christmas_ferris.png" width="164">
 
 # 🎄 Advent of Code {year}
